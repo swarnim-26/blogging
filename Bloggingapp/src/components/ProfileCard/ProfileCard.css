@@ -1,0 +1,99 @@
+.profile-card {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(218, 160, 179, 0.24);
+  border-radius: 9px;
+  padding: 19px 22px 18px;
+  text-align: center;
+  box-shadow: 0 16px 36px rgba(111, 76, 89, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.profile-card h3 {
+  margin: 0 -22px 15px;
+  padding: 0 22px 13px;
+  text-align: left;
+  border-bottom: 1px solid rgba(214, 151, 171, 0.22);
+  color: #342d35;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.profile-card h3 span {
+  color: #f47eac;
+  font-size: 13px;
+}
+
+.profile-photo-wrap {
+  width: 118px;
+  height: 118px;
+  margin: 0 auto 13px;
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff9fc1, #ffd8e5);
+  position: relative;
+}
+
+.profile-photo-wrap::after {
+  content: "";
+  position: absolute;
+  right: -7px;
+  bottom: 10px;
+  width: 36px;
+  height: 30px;
+  border-radius: 60% 40% 55% 45%;
+  background: #ff8db6;
+  transform: rotate(-25deg);
+  box-shadow: -15px 4px 0 #ffc1d6;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+.profile-card h4 {
+  color: #372f38;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.username {
+  max-width: 230px;
+  margin: 3px auto 15px;
+  color: #5c505a;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.stats strong {
+  display: block;
+  color: #ef6f9f;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.stats span {
+  font-size: 11px;
+  color: #736770;
+}
+
+.profile-card button {
+  width: 100%;
+  height: 40px;
+  border-radius: 7px;
+  background: linear-gradient(90deg, #f879aa, #f1689d);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 12px 24px rgba(241, 104, 157, 0.24);
+}

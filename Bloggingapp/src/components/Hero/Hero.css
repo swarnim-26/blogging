@@ -1,0 +1,141 @@
+.hero {
+  min-height: 410px;
+  margin-top: -83px;
+  margin-left: -25px;
+  margin-right: -25px;
+  padding: 136px 64px 56px;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(255, 247, 250, 0.94) 0%, rgba(255, 247, 250, 0.72) 38%, rgba(255, 247, 250, 0.1) 72%),
+    var(--hero-bg);
+  background-size: cover;
+  background-position: center 42%;
+  box-shadow: inset 0 -70px 60px rgba(255, 248, 250, 0.96);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 310px;
+  height: 310px;
+  right: -70px;
+  bottom: -72px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 209, 225, 0.8), rgba(255, 209, 225, 0) 68%);
+}
+
+.hero::after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34px;
+  background:
+    radial-gradient(18px 14px at 20px 0, transparent 17px, #fff8fa 18px) repeat-x,
+    linear-gradient(#fff8fa, #fff8fa);
+  background-size: 42px 34px, 100% 18px;
+  background-position: 0 0, 0 16px;
+}
+
+.hero-copy {
+  width: min(530px, 54%);
+  position: relative;
+  z-index: 2;
+}
+
+.hero-flower-vine,
+.hero-camera-sticker {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-flower-vine {
+  width: clamp(190px, 18vw, 310px);
+  right: 31%;
+  top: -12px;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+.hero-camera-sticker {
+  width: clamp(190px, 20vw, 340px);
+  right: 48px;
+  top: 92px;
+  border-radius: 18px;
+  transform: rotate(7deg);
+  box-shadow: 0 18px 40px rgba(113, 70, 88, 0.16);
+}
+
+.morning {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #3c333b;
+  font-size: 21px;
+  letter-spacing: 0;
+  margin-bottom: 8px;
+}
+
+.morning svg {
+  color: #fb7aaa;
+  font-size: 22px;
+}
+
+.hero h1 {
+  margin: 0 0 20px;
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: clamp(64px, 7vw, 94px);
+  font-weight: 500;
+  line-height: 0.9;
+  color: #f37baa;
+}
+
+.subtitle {
+  color: #584b54;
+  font-size: 17px;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.hero button {
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 22px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #fb7cac, #f4669c);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 15px 28px rgba(236, 98, 150, 0.3);
+  transition: 0.25s ease;
+}
+
+.hero button:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    margin-top: 22px;
+    padding: 70px 28px 52px;
+    background-position: 62% center;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .hero-flower-vine,
+  .hero-camera-sticker {
+    opacity: 0.22;
+  }
+}

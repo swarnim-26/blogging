@@ -1,0 +1,135 @@
+.navbar {
+  height: 58px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+  z-index: 5;
+}
+
+.search-box {
+  width: min(520px, 48vw);
+  height: 52px;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.78);
+  padding: 0 18px;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 12px 35px rgba(119, 71, 88, 0.1);
+  gap: 14px;
+  backdrop-filter: blur(16px);
+}
+
+.search-box svg {
+  color: #413a43;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #5f5660;
+  background: transparent;
+}
+
+.search-box kbd {
+  min-width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: #fff3f7;
+  border: 1px solid #ffd5e4;
+  color: #ee6d9d;
+  font: 600 13px/1 "Poppins", sans-serif;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  color: #fff;
+}
+
+.auth-btn {
+  height: 52px;
+  padding: 0 18px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 14px 28px rgba(226, 97, 146, 0.12);
+}
+
+.auth-btn-primary {
+  background: linear-gradient(90deg, #ff94bd, #f76fa4);
+  border-color: transparent;
+}
+
+.write-btn {
+  height: 52px;
+
+  padding: 0 27px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ff94bd, #f76fa4);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 14px 28px rgba(226, 97, 146, 0.28);
+}
+
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+  color: #fff;
+  filter: drop-shadow(0 3px 7px rgba(79, 47, 59, 0.22));
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 20px rgba(90, 56, 69, 0.18);
+}
+
+.nav-name {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-shadow: 0 2px 8px rgba(74, 40, 55, 0.22);
+}
+
+.tiny-icon {
+  color: #fff;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .nav-right {
+    justify-content: flex-end;
+    gap: 12px;
+  }
+
+  .nav-name,
+  .tiny-icon {
+    display: none;
+  }
+}

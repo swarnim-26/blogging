@@ -1,0 +1,19 @@
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 286px;
+  gap: 28px;
+  margin-top: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.left,
+.right {
+  min-width: 0;
+}
+
+@media (max-width: 1120px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+  }
+}

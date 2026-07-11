@@ -1,0 +1,124 @@
+.footer-banner {
+  min-height: 190px;
+  margin-top: 24px;
+  padding: 30px 44px 28px 340px;
+  border-radius: 9px;
+  background:
+    radial-gradient(circle at 85% 28%, rgba(255, 255, 255, 0.75) 0 2px, transparent 3px),
+    radial-gradient(circle at 12% 22%, rgba(244, 102, 156, 0.32) 0 8px, transparent 9px),
+    linear-gradient(135deg, #ffd9e4, #ffc0d4 58%, #ffd9e7);
+  display: flex;
+  align-items: center;
+  color: #9d4768;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(218, 160, 179, 0.25);
+  box-shadow: 0 16px 38px rgba(112, 70, 87, 0.1);
+}
+
+.footer-banner::before,
+.footer-banner::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.footer-banner::before {
+  width: 88px;
+  height: 88px;
+  right: 55px;
+  bottom: -22px;
+  border-radius: 52% 48% 58% 42%;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow:
+    -36px -7px 0 rgba(255, 139, 181, 0.55),
+    28px -30px 0 rgba(255, 214, 228, 0.9);
+  transform: rotate(-20deg);
+}
+
+.footer-banner::after {
+  inset: 0;
+  background-image:
+    linear-gradient(45deg, transparent 47%, rgba(239, 104, 155, 0.55) 48% 52%, transparent 53%),
+    linear-gradient(-45deg, transparent 47%, rgba(239, 104, 155, 0.55) 48% 52%, transparent 53%);
+  background-size: 50px 50px;
+  background-position: 86% 45%, 86% 45%;
+  opacity: 0.24;
+}
+
+.disco {
+  position: absolute;
+  left: 45px;
+  bottom: -70px;
+  width: 255px;
+  height: 255px;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 22px rgba(87, 58, 68, 0.18));
+  mix-blend-mode: multiply;
+  z-index: 1;
+}
+
+.banner-lily {
+  position: absolute;
+  right: 34px;
+  bottom: -22px;
+  width: 135px;
+  height: 135px;
+  object-fit: contain;
+  opacity: 0.88;
+  mix-blend-mode: multiply;
+  transform: rotate(-12deg);
+  z-index: 1;
+}
+
+.footer-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+}
+
+.footer-banner h2 {
+  color: #f06f9f;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.footer-banner p {
+  max-width: 490px;
+  color: #6d5864;
+  font-size: 14px;
+  line-height: 1.65;
+  margin-bottom: 18px;
+}
+
+.footer-banner button {
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 21px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f879aa, #f1689d);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 12px 24px rgba(241, 104, 157, 0.24);
+}
+
+@media (max-width: 900px) {
+  .footer-banner {
+    padding: 180px 25px 25px;
+  }
+
+  .disco {
+    left: 50%;
+    top: -78px;
+    bottom: auto;
+    transform: translateX(-50%);
+  }
+
+  .banner-lily {
+    width: 100px;
+    height: 100px;
+  }
+}
