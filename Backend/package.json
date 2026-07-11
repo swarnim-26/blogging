@@ -21,6 +21,7 @@
     "mysql2": "^3.22.6"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "vite": "^8.1.4"
   }
 }
